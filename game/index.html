@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091522">
+  <title>Aurelion Tactics: The Sunken Crown — Aanx Code</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <main id="app">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-seal" aria-hidden="true"><span>✦</span></div>
+        <div><div class="brand">AANX <b>CODE</b></div><div class="brand-note">FIELD ARCHIVE · 07</div></div>
+      </div>
+      <div class="game-title"><span class="eyebrow">THE SUNKEN CROWN</span><strong>Aurelion <i>Tactics</i></strong></div>
+      <div class="top-actions">
+        <div class="turn-readout"><span class="live-dot"></span><span id="phase-label">OATHBOUND PHASE</span><b id="turn-label">TURN 01</b></div>
+        <button id="help-button" class="icon-button" aria-label="Help and controls" title="Help / H">?</button>
+        <button id="mute-button" class="icon-button" aria-label="Mute generated audio" title="Sound">♫</button>
+      </div>
+    </header>
+    <section class="battle-layout">
+      <div class="field-column">
+        <div class="field-caption">
+          <div><span class="eyebrow" id="mission-kicker">MISSION I · LOW TIDE</span><h1 id="mission-title">The Bell Beneath</h1></div>
+          <div class="field-coordinates"><span>THE AURELION ARCHIPELAGO</span><b id="round-label">TIDE CYCLE 01</b></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="battlefield" width="930" height="620" aria-label="Tactical battlefield. Select an oathbound hero, then choose a tile or ability target."></canvas>
+          <div class="map-stamp"><span class="stamp-mark">A</span><span>AEGIS REACH<br><b id="map-stamp">LOW TIDE · 06:18</b></span></div>
+        </div>
+        <div class="terrain-legend" id="terrain-legend"></div>
+      </div>
+      <aside class="command-panel">
+        <section class="panel-card objective-card">
+          <div class="panel-heading"><span class="section-label">FIELD ORDERS</span><span class="order-glyph">✧</span></div>
+          <h2 id="objective-title">Rouse the drowned bells</h2>
+          <p id="objective-copy">Stand upon both Tide Shrines, then break the Hollow captain's line.</p>
+          <div class="objective-progress" id="objective-progress"></div>
+        </section>
+        <section class="panel-card unit-card" id="unit-card"></section>
+        <section class="panel-card abilities-card">
+          <div class="panel-heading"><span class="section-label">OATH ARTS</span><span class="section-aside">1 — 3 TO CAST</span></div>
+          <div class="ability-list" id="ability-list"></div>
+          <div class="combo-hint" id="combo-hint"><span class="combo-spark">✦</span><span><b>COMBINATION</b><br>Wet foes meet flame in a blinding steam burst.</span></div>
+        </section>
+        <section class="panel-card enemy-card">
+          <div class="panel-heading"><span class="section-label">HOLLOW COURT</span><span class="enemy-count" id="enemy-count">06 HOSTILES</span></div>
+          <div class="enemy-list" id="enemy-list"></div>
+        </section>
+        <div class="combat-preview" id="combat-preview" aria-live="polite"></div>
+      </aside>
+    </section>
+    <footer class="battle-footer">
+      <div class="timeline-block">
+        <div class="timeline-title"><span class="section-label">INITIATIVE</span><span id="timeline-caption">NEXT · OATHBOUND</span></div>
+        <div class="initiative-track" id="initiative-track"></div>
+      </div>
+      <div class="footer-controls">
+        <div class="footer-status" id="footer-status">Choose a hero. The tide turns only when you end the round.</div>
+        <button class="end-turn-button" id="end-turn-button">END TURN <span>SPACE</span></button>
+        <div class="battle-log" id="battle-log" aria-live="polite"></div>
+      </div>
+    </footer>
+    <div id="overlay" class="overlay hidden" role="dialog" aria-modal="true"></div>
+    <p id="screen-reader-status" class="sr-only" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
