@@ -1,5 +1,9 @@
 # Aurelion Tactics: The Sunken Crown
 
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/a2nk/bounty-aurelion-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/a2nk/bounty-aurelion-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
 **AANX CODE** presents an original, offline-first tactics campaign set across the drowned Aurelion archipelago. Five oathbound heroes fight the Hollow Court through three missions, where a shrine, a strip of saltwood, or a narrow causeway can decide the tide.
 
 Play with desktop Chrome by running `node serve.ts` and opening `http://localhost:8080`. The entire game is static under `game/`; it makes no network requests and uses no downloaded images, typefaces, audio, or libraries. To build the submission bundle, run `MAKEFUN_OUTPUT_DIR=out node main.ts`.
